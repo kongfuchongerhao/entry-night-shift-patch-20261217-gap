@@ -181,8 +181,9 @@ def paint_patch(canvas):
     canvas.stroke(c - 70, 620, c, 676, 9, ORANGE)
     canvas.stroke(c + 70, 620, c, 676, 9, ORANGE)
     canvas.sparkle(c, 692, 14, GOLD)
+    # Chest lights sit on one baseline, clear of the collar sparkle.
     for index, colour in enumerate([TEAL, GOLD, ORANGE, TEAL]):
-        canvas.disc(406 + index * 70, 700, 11, colour)
+        canvas.disc(406 + index * 70, 702, 11, colour)
 
     canvas.centred_text("OPERATOR", c, 738, 10, CREAM)
     canvas.centred_text("EST 03:00", c, 842, 7, GOLD)
